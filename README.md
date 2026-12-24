@@ -104,14 +104,6 @@
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
 </p>
 
-### Computer Science Fundamentals
-
-- Data Structures & Algorithms (C++)
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
-
 ---
 
 ## 📌 Featured Projects
