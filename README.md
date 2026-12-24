@@ -175,22 +175,6 @@ An academic research project investigating evidence-aware fake news detection an
 
 ---
 
-## 💡 Problem Solving
-
-I regularly practice Data Structures and Algorithms using C++ to strengthen my analytical thinking and software engineering fundamentals.
-
-- **Platform:** LeetCode
-- **Problems Solved:** 200+
-- **Language:** C++
-
-<p>
-  <a href="https://leetcode.com/u/arhum_2004/">
-    <img src="https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
-
----
-
 ## 🌐 Connect with Me
 
 <p align="center">
