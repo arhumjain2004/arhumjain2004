@@ -114,29 +114,6 @@
 
 ---
 
-## 💼 Experience
-
-### Web Developer Intern — MIRAIX Private Limited
-
-**July 2026 – August 2026**
-
-Worked on **WorkSphere**, a MERN-based project and task management platform.
-
-- Developed responsive frontend interfaces using React.js and Tailwind CSS.
-- Integrated 17 RESTful API endpoints across authentication, projects, tasks, and teams.
-- Worked with JWT authentication and role-based access control.
-- Collaborated on frontend-backend integration and cross-browser compatibility.
-
-**Technologies:** React.js, Tailwind CSS, Node.js, Express.js, MongoDB, REST APIs, JWT.
-
-### Generative AI & Cloud Computing Intern — IBM SkillsBuild × AICTE
-
-**May 2026 – June 2026 | BharatCares (CSRBOX)**
-
-- Completed a six-week virtual internship covering Generative AI, Prompt Engineering, LLMs, cloud API architecture, and AI workflows.
-
----
-
 ## 📌 Featured Projects
 
 ### 🧠 DocMind AI — Intelligent RAG Document Assistant
